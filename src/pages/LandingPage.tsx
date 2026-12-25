@@ -51,11 +51,11 @@ export function LandingPage() {
               id="landing-title"
               className="font-serif text-3xl sm:text-4xl lg:text-[2.65rem] font-bold leading-tight tracking-tight text-[var(--text-primary)] m-0"
             >
-              A User-Directed Framework for Human–AI Collaboration: Steer Dialed
+              A User-Directed Framework for Human–AI Collaboration: Steer Dialer
             </h1>
 
             <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed m-0 max-w-xl">
-              Most AI tools only let you choose what to ask; Steer Dialed puts a single visible control beside every prompt so you choose whether the AI answers directly, coaches your thinking, or challenges your assumptions—with inspectable claims and human authority built in.
+              Most AI tools only let you choose what to ask; Steer Dialer puts a single visible control beside every prompt so you choose whether the AI answers directly, coaches your thinking, or challenges your assumptions—with inspectable claims and human authority built in.
             </p>
           </div>
 

@@ -59,7 +59,7 @@ export function Dial() {
     <div className="flex flex-wrap items-center gap-2.5">
       <div
         role="radiogroup"
-        aria-label="Steer Dialed"
+        aria-label="Steer Dialer"
         className="grid grid-cols-3 gap-1 p-1 rounded-xl border border-[var(--border-default)] bg-[var(--bg-elevated)] shrink-0"
       >
         {DIAL_OPTIONS.map((option, idx) => {

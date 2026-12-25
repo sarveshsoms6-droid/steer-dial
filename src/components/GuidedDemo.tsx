@@ -17,7 +17,7 @@ const GUIDED_STEPS: GuidedStepSpec[] = [
     duration: '15s',
     route: '/',
     description:
-      'One always-visible three-position Steer Dialed control lets users choose how the AI participates—Answer, Coach, or Challenge—while keeping context.',
+      'One always-visible three-position Steer Dialer control lets users choose how the AI participates—Answer, Coach, or Challenge—while keeping context.',
     actionHint: 'Notice the animated hero preview and three CTAs.',
   },
   {

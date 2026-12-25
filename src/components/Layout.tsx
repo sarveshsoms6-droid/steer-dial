@@ -258,7 +258,7 @@ export function Layout({ children }: LayoutProps) {
       <footer className="border-t border-[var(--border-default)] bg-surface py-5 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[var(--text-secondary)]">
           <p className="m-0">
-            Steer Dialed — Prototype for &ldquo;Redesign the Human–AI Experience&rdquo; (IISc AI Symposium 2027). Runs locally offline in demo mode.
+            Steer Dialer — Prototype for &ldquo;Redesign the Human–AI Experience&rdquo; (IISc AI Symposium 2027). Runs locally offline in demo mode.
           </p>
           <div className="flex items-center gap-4 shrink-0">
             <Link to="/about" className="hover:text-[var(--text-primary)] underline underline-offset-4">

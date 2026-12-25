@@ -45,7 +45,7 @@ export function ComparePage() {
             Compare Modes Side by Side
           </h1>
           <p className="text-[15px] text-[var(--text-secondary)] m-0 max-w-2xl">
-            Same task across a conventional unlabelled chatbot and the three Steer Dialed strategies.
+            Same task across a conventional unlabelled chatbot and the three Steer Dialer strategies.
           </p>
         </div>
 

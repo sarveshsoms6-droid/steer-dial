@@ -160,7 +160,7 @@ export function HeroDialPreview() {
         <div className="space-y-1.5">
           <div className="flex items-center justify-between gap-2">
             <span className="text-xs font-semibold text-[var(--text-secondary)]">
-              Steer Dialed
+              Steer Dialer
             </span>
             <span className="text-xs text-[var(--text-secondary)]">
               Use click or arrow keys
@@ -169,7 +169,7 @@ export function HeroDialPreview() {
 
           <div
             role="radiogroup"
-            aria-label="Steer Dialed mode selector"
+            aria-label="Steer Dialer mode selector"
             className="grid grid-cols-3 gap-1.5 p-1 rounded-xl border border-[var(--border-default)] bg-[var(--bg-elevated)]"
           >
             {HERO_MODES.map((item, idx) => {

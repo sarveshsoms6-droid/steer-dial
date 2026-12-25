@@ -1,8 +1,8 @@
-# A User-Directed Framework for Human–AI Collaboration: Steer Dialed
+# A User-Directed Framework for Human–AI Collaboration: Steer Dialer
 
 Interactive prototype for **"Redesign the Human–AI Experience" (IISc AI Symposium 2027)**.
 
-Most AI chat interfaces let users control only *what* they ask. **Steer Dialed** puts a single, always-visible three-position control beside the prompt so users decide *how* the AI participates—**Answer**, **Coach**, or **Challenge**—while keeping conversation context, exposing claim-level trust cues, and enforcing explicit human-authority checkpoints for consequential actions.
+Most AI chat interfaces let users control only *what* they ask. **Steer Dialer** puts a single, always-visible three-position control beside the prompt so users decide *how* the AI participates—**Answer**, **Coach**, or **Challenge**—while keeping conversation context, exposing claim-level trust cues, and enforcing explicit human-authority checkpoints for consequential actions.
 
 ## Running Locally
 
@@ -38,10 +38,10 @@ Both [vercel.json](./vercel.json) and [netlify.toml](./netlify.toml) are configu
 
 Click the **Guided demo** button in the top navigation bar to walk through these exact 8 stages with on-screen tooltips (total: 5:00):
 
-1. **Landing (0:00–0:15 · 15s)**: Show the core premise on `/`—the animated Steer Dialed control shifting strategies on one prompt, plus the three CTAs (`Try the demo`, `Compare modes`, `See the journeys`).
+1. **Landing (0:00–0:15 · 15s)**: Show the core premise on `/`—the animated Steer Dialer control shifting strategies on one prompt, plus the three CTAs (`Try the demo`, `Compare modes`, `See the journeys`).
 2. **Chat in Answer Mode & Trust Inspector (0:15–1:15 · 60s)**: Open `/chat` with Scenario 1 (*Choosing a college course*). Point out quiet underline + icon + number claim cues, tap Claim 2 (*Assumption*), and inspect the label rationale, confidence level, reasoning steps, and sample source in the Trust Inspector.
 3. **Flag a Label & Revised Reply (1:15–2:00 · 45s)**: Click **Flag this label**, choose **Wrong label**, and submit. Show the claim changing to *Disputed by you*, the *Feedback logged* banner with **Undo**, and the AI's revision follow-up offering to re-check.
-4. **Switch Dial to Coach on the Same Task (2:00–3:00 · 60s)**: Tap **Coach** on Steer Dialed (`Switched to Coach. Context kept.` + Undo toast). Pick a quick-reply chip, reveal progressive **Hint 1 / 2 / 3**, and click **I'm stuck, explain fully** to unlock the full worked explanation.
+4. **Switch Dial to Coach on the Same Task (2:00–3:00 · 60s)**: Tap **Coach** on Steer Dialer (`Switched to Coach. Context kept.` + Undo toast). Pick a quick-reply chip, reveal progressive **Hint 1 / 2 / 3**, and click **I'm stuck, explain fully** to unlock the full worked explanation.
 5. **Switch to Challenge & Tune Intensity (3:00–3:45 · 45s)**: Tap **Challenge** to surface *Assumptions I notice*, *Counter-argument*, *What would change my mind*, and a closing check. Slide intensity across **Gentle → Firm → Tough** to show how pushback sharpens without changing topic.
 6. **Compare Page (3:45–4:15 · 30s)**: Open `/compare` to contrast a conventional unlabelled chatbot baseline against Answer, Coach, and Challenge simultaneously across preset tasks.
 7. **Voice Journey in Tamil & Low-Bandwidth Mode (4:15–4:45 · 30s)**: Switch to **தமிழ் (Tamil)** and turn **Low-bandwidth on** (animations and images off). Open Scenario 4 (*GST filing steps*), trigger **Play demo voice input**, and test **Read aloud** / **Stop reading**.

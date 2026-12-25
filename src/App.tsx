@@ -14,7 +14,7 @@ export function App() {
   const { theme, mode, language, lowBandwidth } = useAppStore();
 
   useEffect(() => {
-    document.title = 'Steer Dialed';
+    document.title = 'Steer Dialer';
     const root = document.documentElement;
     root.setAttribute('data-theme', theme);
     root.setAttribute('data-mode', mode);

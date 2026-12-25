@@ -5,7 +5,7 @@ export function AboutPage() {
     <div className="max-w-4xl mx-auto w-full px-4 sm:px-6 py-8 sm:py-12 space-y-6">
       <div className="space-y-2">
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--text-primary)] m-0">
-          About Steer Dialed
+          About Steer Dialer
         </h1>
         <p className="text-[15px] text-[var(--text-secondary)] m-0">
           Design rationale, language coverage disclosure, references, and AI tools disclosure for the IISc AI Symposium 2027 prototype.

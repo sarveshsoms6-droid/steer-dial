@@ -1,8 +1,8 @@
 {
-  "name": "steer-dialed",
+  "name": "steer-dialer",
   "private": true,
   "version": "0.1.0",
-  "description": "A User-Directed Framework for Human-AI Collaboration: Steer Dialed",
+  "description": "A User-Directed Framework for Human-AI Collaboration: Steer Dialer",
   "type": "module",
   "scripts": {
     "dev": "vite",

@@ -55,9 +55,9 @@ export const PERSONA_JOURNEYS: PersonaJourney[] = [
       },
       {
         stage: 'Set the mode',
-        featureUsed: 'Steer Dialed (Coach)',
+        featureUsed: 'Steer Dialer (Coach)',
         caption:
-          'Priya clicks Coach on Steer Dialed; context is preserved and an Undo toast confirms the switch.',
+          'Priya clicks Coach on Steer Dialer; context is preserved and an Undo toast confirms the switch.',
         userPrompt: 'Switched to Coach. Context kept.',
         activeMode: 'coach',
         demoHeading: 'Dial set to Coach',
@@ -128,7 +128,7 @@ export const PERSONA_JOURNEYS: PersonaJourney[] = [
       },
       {
         stage: 'Set the mode',
-        featureUsed: 'Steer Dialed (Challenge) + Intensity Slider',
+        featureUsed: 'Steer Dialer (Challenge) + Intensity Slider',
         caption:
           'Arun selects Challenge and sets Intensity to Firm (with Gentle and Tough one drag away).',
         userPrompt: 'Challenge · Intensity: Firm',
@@ -199,7 +199,7 @@ export const PERSONA_JOURNEYS: PersonaJourney[] = [
       },
       {
         stage: 'Set the mode',
-        featureUsed: 'Steer Dialed (Answer) + Simplified Explanations',
+        featureUsed: 'Steer Dialer (Answer) + Simplified Explanations',
         caption:
           'Meenakshi keeps Answer mode on with Simplified Explanations enabled so steps stay short and clear.',
         userPrompt: 'Simplified mode: On · Language: Tamil (demo)',
