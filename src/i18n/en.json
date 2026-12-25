@@ -1,0 +1,50 @@
+{
+  "appTitle": "Steer Dialed",
+  "nav": {
+    "home": "Home",
+    "chat": "Chat",
+    "compare": "Compare",
+    "journeys": "Journeys",
+    "settings": "Settings",
+    "about": "About"
+  },
+  "modes": {
+    "answer": "Answer",
+    "coach": "Coach",
+    "challenge": "Challenge"
+  },
+  "header": {
+    "modePrefix": "Mode",
+    "memoryOn": "Memory: on",
+    "memoryOff": "Memory: off",
+    "lowBandwidthOn": "Low-bandwidth on",
+    "resetDemo": "Reset demo"
+  },
+  "chat": {
+    "scenariosHeading": "Demo Scenarios",
+    "newChat": "New chat",
+    "activePrefix": "Active",
+    "welcomeTitle": "Welcome! What would you like help with today?",
+    "welcomeBody": "Type what you need in the dialog box below. I will recommend whether Answer, Coach, or Challenge fits best—or pick any chatbox directly.",
+    "composerPlaceholder": "What would you like help with today? Type here...",
+    "send": "Send",
+    "stop": "Stop",
+    "voice": "Voice",
+    "readAloud": "Read aloud",
+    "stopReading": "Stop reading",
+    "playDemoVoice": "Play demo voice input",
+    "simplifiedBadge": "Simplified view",
+    "trustHint": "Tap any underlined claim to open the Trust Inspector.",
+    "trustDisclaimer": "Labels are confidence signals, not guarantees."
+  },
+  "settings": {
+    "title": "Settings & Preferences",
+    "subtitle": "Control trust label density, human-authority permissions, contextual memory, language, and bandwidth preferences.",
+    "languageHeading": "Language (English / Hindi / Tamil)",
+    "languageHelp": "Applies to UI labels and the voice GST filing demo scenario.",
+    "simplifiedTitle": "Simplified explanations",
+    "simplifiedHelp": "Show a shorter, plain-language version of AI replies.",
+    "lowBandwidthTitle": "Low-bandwidth mode",
+    "lowBandwidthHelp": "Text-first interface with animations, streaming simulation, and images turned off."
+  }
+}
